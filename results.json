@@ -1,0 +1,72 @@
+{
+ "needed": 7.1,
+ "table": [
+  {
+   "from": 0,
+   "stars": 14,
+   "found": 0,
+   "strongest wave": 0
+  },
+  {
+   "from": 5,
+   "stars": 10,
+   "found": 1,
+   "strongest wave": 0
+  },
+  {
+   "from": 7.1,
+   "stars": 13,
+   "found": 5,
+   "strongest wave": 0
+  },
+  {
+   "from": 10,
+   "stars": 20,
+   "found": 19,
+   "strongest wave": 0
+  },
+  {
+   "from": 15,
+   "stars": 26,
+   "found": 26,
+   "strongest wave": 0
+  },
+  {
+   "from": 30,
+   "stars": 157,
+   "found": 157,
+   "strongest wave": 46
+  }
+ ],
+ "wrong period": 0,
+ "good planets that were doubted": 4,
+ "period error": 9.649028334834941e-05,
+ "size error": 0.030489466131327525,
+ "nothing": {
+  "stars": 100,
+  "false alarms": 0
+ },
+ "two stars": {
+  "pairs": 80,
+  "found": 79,
+  "doubted": 70
+ },
+ "without flattening": {
+  "planets": 120,
+  "found": 29,
+  "found with it": 103,
+  "nothing": 50,
+  "false alarms": 0
+ },
+ "seconds": 0.88,
+ "picture": {
+  "period": 7.942,
+  "found": 7.942,
+  "size": 0.0172,
+  "found size": 0.0174,
+  "strength": 31.1,
+  "dips": 10,
+  "depth": 301,
+  "changes by": 35771
+ }
+}
